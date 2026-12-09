@@ -6,7 +6,8 @@
   <title>CI Webapp</title>
 </head>
 <body>
-  <h1>Application Web CI - Version 1</h1>
+  <h1>Application Web CI - Version 2</h1>
   <p>Application déployée par la chaîne GitHub → Jenkins → Maven → Tomcat.</p>
+  <p>Cette version a été envoyée sur GitHub par un push.</p>
 </body>
 </html>
