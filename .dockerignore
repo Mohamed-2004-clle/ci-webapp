@@ -1,0 +1,3 @@
+# Contexte de build minimal : on envoie au moteur Docker uniquement le WAR
+*
+!target/ci-webapp.war
