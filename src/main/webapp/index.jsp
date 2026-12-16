@@ -1,4 +1,4 @@
-<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" import="dz.univ.tp.PageAccueil" %>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -6,8 +6,8 @@
   <title>CI Webapp</title>
 </head>
 <body>
-  <h1>Application Web CI - Version 3 (Docker)</h1>
-  <p>Application déployée par la chaîne GitHub → Jenkins → Maven → Docker (Tomcat 11).</p>
-  <p>Cette version tourne dans un conteneur.</p>
+  <h1><%= new PageAccueil().titre(4) %> (TP5)</h1>
+  <p>Cette version a été envoyée sur GitHub par un push.</p>
+  <p>Application déployée par la chaîne GitHub → Jenkins → Maven → Tomcat 11.</p>
 </body>
 </html>
